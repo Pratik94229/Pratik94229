@@ -1,154 +1,145 @@
-# 👋 Hi, I'm Pratik Thorat
+![Developer Banner](https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:172D4E,100:2563EB&height=200&section=header&text=PRATIK%20THORAT&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=JAVA%20BACKEND%20DEVELOPER%20%7C%20REACT%20DEVELOPER&descSize=16&descAlignY=62)
 
-\<h3 align="center">Java Backend Developer | Spring Boot | React.js | REST APIs\</h3>
+<h3 align="center">Building reliable backends. Creating better software.</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/pratik-thorat94229/](https://www.linkedin.com/in/pratik-thorat94229/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://medium.com/@pratik.941](https://medium.com/@pratik.941)">
-&#x20;   \<img src="[https://img.shields.io/badge/Medium-Read%20Articles-black?style=for-the-badge&logo=medium](https://img.shields.io/badge/Medium-Read%20Articles-black?style=for-the-badge\&logo=medium)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:pratik.941\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Pratik94229&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=Pratik94229\&style=for-the-badge\&color=blue)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/pratik-thorat94229/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Pratik94229"><img src="https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white" /></a>
+  <a href="https://medium.com/@pratik.941"><img src="https://img.shields.io/badge/Medium-Read%20Articles-black?logo=medium&logoColor=white" /></a>
+  <a href="mailto:pratik.941@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm a **Java Backend Developer** passionate about building scalable, maintainable, and efficient web applications.
+I'm **Pratik Thorat**, a Java Backend Developer interested in building robust, scalable, and maintainable applications.
 
-I primarily work with Java and the Spring ecosystem, focusing on backend development, RESTful API design, database management, and application architecture. I also work with React to build interactive frontend applications.
+My primary focus is backend engineering with Java and Spring Boot, developing REST APIs, implementing business logic, and working with relational databases. I also work with React.js for frontend development.
 
-- 💻 Focused on **Java Backend Development** and Full-Stack Engineering.
-- ☕ Working with **Java, Spring Boot, Spring MVC, Hibernate, and Spring Data JPA**.
-- 🔗 Interested in designing and developing robust RESTful APIs.
-- ⚛️ Exploring frontend development with **React.js**.
-- 🗄️ Working with relational databases and data persistence using MySQL.
-- ☁️ Familiar with AWS services, Docker, and application deployment.
-- 📚 Continuously improving my problem-solving and software engineering skills.
-
----
-
-## 🛠️ Technical Skills
-
-### Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,hibernate,maven](https://skillicons.dev/icons?i=java,spring,hibernate,maven)" />
-\</p>
-
-- Core Java, Java 8
-- OOP Concepts and Design Patterns
-- Spring Framework, Spring Boot, Spring MVC
-- Spring Data JPA, Hibernate
-- RESTful Web Services and REST API Development
-- JDBC
-- Exception Handling and Collections
-
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,js,html,css,bootstrap](https://skillicons.dev/icons?i=react,js,html,css,bootstrap)" />
-\</p>
-
-- React.js
-- JavaScript
-- HTML5 and CSS3
-- Bootstrap
-- Component-Based UI Development
-
-### Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,redis](https://skillicons.dev/icons?i=mysql,mongodb,redis)" />
-\</p>
-
-- MySQL
-- MongoDB
-- Redis (Caching fundamentals)
-
-### Tools & Technologies
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,eclipse,idea,postman,linux](https://skillicons.dev/icons?i=git,github,docker,aws,eclipse,idea,postman,linux)" />
-\</p>
-
-- Git and GitHub
-- Maven
-- Postman and Swagger
-- Docker
-- AWS (EC2, S3, RDS, IAM)
-- JIRA
-- JMeter
-- Linux
+- ☕ Java and Spring Boot development
+- 🔗 REST API design and development
+- 🗄️ Database design and persistence with MySQL
+- ⚛️ Frontend development with React.js
+- ☁️ AWS, Docker, and application deployment
+- 🧠 Clean code, OOP, design patterns, and problem-solving
 
 ---
 
-## 💼 Projects
+## ⚙️ Tech Stack
 
-### 🛒 Spring Boot E-commerce Application
+**Backend**
 
-A Java-based e-commerce application focused on backend development and database integration.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-**Technology Stack:**
-`Java` `Spring Boot` `Spring Data JPA` `MySQL` `Maven` `REST APIs`
+**Frontend**
 
-**Key Areas:**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-- Product and customer management.
-- Shopping cart functionality.
-- Order processing and management.
-- Database operations and transaction management.
-- REST API development.
+**Database**
 
-🔗 Explore my repositories: [GitHub Projects](https://github.com/Pratik94229)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### 📚 Learning Management System (LMS)
+**Tools, Cloud & Testing**
 
-Worked as a backend developer on a Learning Management System.
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**Technology Stack:**
-`Java` `Spring Boot` `Spring Data JPA` `MySQL` `AWS S3`
+---
 
-**Key Modules:**
+## 🚀 Featured Projects
+
+### 01. E-Commerce Application
+
+**Spring Boot | Java | MySQL | Spring Data JPA**
+
+A backend-focused e-commerce application implementing core shopping and order management functionality.
+
+- Product and category management
+- Customer management
+- Shopping cart functionality
+- Order processing
+- JDBC transaction management
+- Exception handling and REST APIs
+
+[Explore Repository →](https://github.com/Pratik94229/sb-ecom)
+
+### 02. Learning Management System
+
+**Spring Boot | Java | MySQL | AWS S3**
+
+Backend development for a Learning Management System as part of a four-member team.
 
 - User Management
 - Course and Module Management
 - Community and Thread Management
 - Library Management
 - Assessment Management
+- Video and PDF storage using AWS S3
 
 ---
 
-## 🎯 Currently Exploring
+## 🧠 Areas of Interest
 
-- Advanced Java and JVM Internals
-- Spring Boot Best Practices
+| Backend Engineering | Application Development |
+|:---|:---|
+| Java & JVM Internals | React.js |
+| Spring Boot & Spring MVC | JavaScript |
+| REST API Design | Component-Based UI |
+| Hibernate & JPA | Frontend Integration |
+| Database Transactions | Full-Stack Development |
+| Microservices Architecture | Application Deployment |
+
+---
+
+## 🌱 Currently Exploring
+
 - Spring Security and JWT Authentication
 - Microservices Architecture
 - API Gateway and Service Discovery
-- Kafka and Event-Driven Architecture
-- React.js and Modern Frontend Development
+- Apache Kafka and Event-Driven Architecture
+- Advanced Java and JVM Internals
+- React Hooks and State Management
 - Docker and AWS Deployment
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in discussing Java development, Spring Boot, backend architecture, React, and software engineering.
-
-\<p align="left">   \<a href="[https://www.linkedin.com/in/pratik-thorat94229/](https://www.linkedin.com/in/pratik-thorat94229/)">LinkedIn\</a> •   \<a href="[https://medium.com/@pratik.941](https://medium.com/@pratik.941)">Medium\</a> •   \<a href="[https://github.com/Pratik94229](https://github.com/Pratik94229)">GitHub\</a> •   \<a href="mailto\:pratik.941\@gmail.com">Email\</a> \</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Pratik94229&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Pratik94229\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Pratik94229&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Pratik94229\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pratik94229&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Pratik94229&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Pratik94229\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pratik94229&layout=compact&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \*\*"Building reliable backend systems, one API at a time."\*\* 🚀 \</p>
+![GitHub Streak](https://streak-stats.demolab.com/?user=Pratik94229&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to connecting with developers, discussing backend engineering, exploring new technologies, and collaborating on interesting projects.
+
+- **LinkedIn:** [Pratik Thorat](https://www.linkedin.com/in/pratik-thorat94229/)
+- **GitHub:** [@Pratik94229](https://github.com/Pratik94229)
+- **Medium:** [@pratik.941](https://medium.com/@pratik.941)
+- **Email:** [pratik.941@gmail.com](mailto:pratik.941@gmail.com)
+
+---
+
+<p align="center">
+  <i>"First make it work. Then make it right. Then make it better."</i>
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:172D4E,100:2563EB&height=100&section=footer)
